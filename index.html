@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio | Yasuri</title>
+    <style>
+        /* Estilos generales - Moderno, limpio y con toque carismático */
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+        
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #0f0f1e, #1a1a2e);
+            color: #e0e0ff;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        
+        header, section {
+            padding: 100px 10%;
+            text-align: center;
+        }
+        
+        h1, h2, h3 {
+            color: #a78bfa;
+        }
+        
+        .btn {
+            display: inline-block;
+            margin: 15px;
+            padding: 14px 30px;
+            background: #7c3aed;
+            color: white;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        
+        .btn:hover {
+            background: #9333ea;
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(124, 58, 237, 0.4);
+        }
+        
+        .skills-grid, .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+        
+        .card {
+            background: rgba(30, 30, 50, 0.6);
+            padding: 30px;
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(167, 139, 250, 0.3);
+            transition: transform 0.3s ease;
+        }
+        
+        .card:hover {
+            transform: translateY(-10px);
+        }
+        
+        /* Animación suave al scroll */
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        /* Dark mode por defecto (ya lo es) */
+        footer {
+            padding: 60px;
+            background: #0a0a15;
+        }
+        
+        .highlight {
+            color: #c4b5fd;
+            font-weight: 700;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1️⃣ Hero Section -->
+    <header id="hero">
+        <h1 style="font-size: 5rem; margin: 0;">Yasuri</h1>
+        <p style="font-size: 1.8rem; margin: 20px 0;">
+            Web Developer | Creadora de Aplicaciones | Disciplina 24/7<br>
+            Código, música y excelencia sin descanso
+        </p>
+        <p style="font-size: 1.5rem; font-style: italic; max-width: 800px; margin: 40px auto;">
+            “Mientras otros duermen, yo estudio, entreno, programo y canto.<br>
+            La constancia es mi superpoder.”
+        </p>
+        <div>
+            <a href="#proyectos" class="btn">🚀 Ver Proyectos</a>
+            <a href="#contacto" class="btn">📩 Contactar</a>
+            <a href="#" class="btn">🎵 Escuchar mi voz (próximamente)</a>
+        </div>
+    </header>
+
+    <!-- 2️⃣ Sobre mí -->
+    <section id="sobre-mi">
+        <h2>👋 Hola, soy Yasuri</h2>
+        <p style="font-size: 1.3rem; max-width: 900px; margin: 40px auto;">
+            Soy una desarrolladora web obsesionada con aprender, una cantante apasionada y una estudiante que rompe récords académicos.<br><br>
+            Domino español e inglés, estudio todos los días sin excusas y creo aplicaciones que mezclan lógica, creatividad y disciplina.
+        </p>
+        <div style="margin: 50px 0;">
+            <p>📚 <strong>Las mejores notas de mi colegio</strong></p>
+            <p>💻 <strong>Desarrollo web todos los días (sí, 24/7)</strong></p>
+            <p>🎶 <strong>Canto porque la música también es código emocional</strong></p>
+            <p>🏋️‍♀️ <strong>Ejercicio diario: mente fuerte, cuerpo fuerte, código limpio</strong></p>
+        </div>
+        <p class="highlight" style="font-size: 1.4rem;">
+            No creo en el talento sin disciplina. Creo en el trabajo constante.
+        </p>
+    </section>
+
+    <!-- 3️⃣ Habilidades -->
+    <section id="habilidades">
+        <h2>💻 Habilidades</h2>
+        <div class="skills-grid">
+            <div class="card">
+                <h3>💻 Desarrollo Web</h3>
+                <ul style="text-align: left; margin: 20px 0;">
+                    <li>HTML5 / CSS3 / Responsive Design</li>
+                    <li>JavaScript (vanilla, lógica sólida)</li>
+                    <li>Creación de aplicaciones web funcionales</li>
+                    <li>UI limpia, clara y moderna</li>
+                    <li>Buenas prácticas y código ordenado</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>🧠 Mentalidad & Disciplina</h3>
+                <ul style="text-align: left; margin: 20px 0;">
+                    <li>Estudio diario sin fallar</li>
+                    <li>Aprendizaje autónomo acelerado</li>
+                    <li>Organización extrema</li>
+                    <li>Constancia nivel élite</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>🌍 Idiomas</h3>
+                <ul style="text-align: left; margin: 20px 0;">
+                    <li>🇪🇸 Español – Nativo</li>
+                    <li>🇺🇸 Inglés – Avanzado (hablado y escrito)</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>🎤 Talentos Extra</h3>
+                <ul style="text-align: left; margin: 20px 0;">
+                    <li>Canto (voz entrenada y expresiva)</li>
+                    <li>Creatividad artística aplicada al diseño</li>
+                    <li>Comunicación clara y segura</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4️⃣ Proyectos -->
+    <section id="proyectos">
+        <h2>🔥 Proyectos</h2>
+        <div class="projects-grid">
+            <div class="card">
+                <h3>🔹 Aplicación Web</h3>
+                <p>Aplicación web desarrollada desde cero, enfocada en funcionalidad, diseño limpio y experiencia de usuario.</p>
+                <p><strong>Tecnologías:</strong> HTML · CSS · JavaScript</p>
+                <p class="highlight">“No solo funciona, se siente bien usarla.”</p>
+            </div>
+            <div class="card">
+                <h3>🔹 Web Personal</h3>
+                <p>Sitio web personal optimizado, responsive y con identidad clara.</p>
+                <p><strong>Enfoque:</strong> Diseño + rendimiento + claridad.</p>
+            </div>
+            <div class="card">
+                <h3>🔹 App Experimental</h3>
+                <p>Proyecto de práctica constante para mejorar lógica, estructura y escalabilidad.</p>
+                <p class="highlight">“Cada proyecto es un nivel más desbloqueado.”</p>
+            </div>
+            <div class="card">
+                <h3>🚧 En progreso</h3>
+                <p>Próximos proyectos: apps más complejas, integración de APIs, diseños avanzados y experiencias interactivas.</p>
+                <p class="highlight">La ambición nunca para.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5️⃣ Rutina de Alto Rendimiento -->
+    <section id="rutina">
+        <h2>🕒 Mi día típico – Alto Rendimiento</h2>
+        <div style="max-width: 800px; margin: 50px auto;">
+            <p>☀️ Estudio diario (sin excusas)</p>
+            <p>💻 Programación constante</p>
+            <p>📖 Mejora continua en inglés</p>
+            <p>🏋️‍♀️ Ejercicio todos los días</p>
+            <p>🎶 Entrenamiento vocal</p>
+            <p>🌙 Revisión y mejora</p>
+        </div>
+        <p class="highlight" style="font-size: 1.5rem;">
+            La disciplina no es una fase, es mi estilo de vida.
+        </p>
+    </section>
+
+    <!-- 6️⃣ Logros Académicos -->
+    <section>
+        <h2>🏆 Logros Académicos</h2>
+        <p>🏆 Mejores notas del colegio</p>
+        <p>📈 Rendimiento académico sobresaliente</p>
+        <p>📚 Constancia y enfoque total en el aprendizaje</p>
+        <p class="highlight">“Excelencia no es suerte, es hábito.”</p>
+    </section>
+
+    <!-- 7️⃣ Filosofía Personal -->
+    <section>
+        <h2>💭 Filosofía Personal</h2>
+        <p style="font-size: 1.6rem; max-width: 900px; margin: 40px auto; font-style: italic;">
+            “Si voy a hacer algo, lo hago bien.<br>
+            Si voy a aprender, aprendo en serio.<br>
+            Y si descanso… es para volver más fuerte.”
+        </p>
+    </section>
+
+    <!-- 8️⃣ Contacto -->
+    <footer id="contacto">
+        <h2>📩 Contacto</h2>
+        <p>📧 Email: yasuri.dev@example.com (cámbialo por el real)</p>
+        <p>🌐 GitHub: github.com/tuusuario (agrega el tuyo)</p>
+        <p>💬 Idiomas: Español & Inglés</p>
+        <br>
+        <p style="font-size: 1.4rem;">
+            Construyendo el futuro, una línea de código a la vez.
+        </p>
+        <p style="margin-top: 40px; font-size: 0.9rem; opacity: 0.7;">
+            © 2025 Yasuri – Multitalento en ascenso 🚀
+        </p>
+    </footer>
+
+</body>
+</html>
+
